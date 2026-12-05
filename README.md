@@ -3,7 +3,7 @@
 Data & AI Platform Engineer building scalable data infrastructure, ML pipelines, and production LLM systems.
 I work across the stack—from ingestion and orchestration to Kubernetes-based platforms and user-facing AI applications.
 
-## What I do
+## Interests
 
 - **Data & AI Platforms** — Design and operate scalable data, ML, and LLM infrastructure
 - **ML & Data Pipelines** — End-to-end pipelines for training, inference, and analytics
@@ -20,7 +20,7 @@ I run a self-hosted Kubernetes cluster ([`homelab`](https://github.com/joseph-ca
 - **Storage & ML Platform** — Garage (S3-compatible object storage) backing MLflow for experiment tracking and artifact storage
 - **Databases** — PostgreSQL 18 run by the CloudNativePG operator, deployed through Argo CD as the shared database for cluster apps
 
-## Tech I work with
+## Tech
 
 | Category | Technologies |
 |----------|-------------|
@@ -31,9 +31,9 @@ I run a self-hosted Kubernetes cluster ([`homelab`](https://github.com/joseph-ca
 | **AI/ML** | Vertex AI, MLflow, RAG systems, pgvector, OpenSearch |
 | **Cloud** | GCP, AWS |
 
-## Featured projects
+## Projects
 
-| Project | What it is |
+| Project | Details |
 |---------|------------|
 | [homelab](https://github.com/joseph-cavarretta/homelab) | Self-hosted k3s cluster provisioned with Ansible and managed via Argo CD GitOps |
 | [agent-dev-harness](https://github.com/joseph-cavarretta/agent-dev-harness) | Standards, guardrails, and MCP servers for AI coding agents |
